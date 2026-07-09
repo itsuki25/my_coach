@@ -1,0 +1,29 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.part {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--plate-gray);
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.label {
+  font-size: 13px;
+  color: var(--chalk);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.red .dot    { background: var(--red); box-shadow: 0 0 6px var(--red); }
+.yellow .dot { background: var(--warn-amber); box-shadow: 0 0 6px var(--warn-amber); }
+.green .dot  { background: var(--green); box-shadow: 0 0 6px var(--green); }
