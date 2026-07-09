@@ -1,0 +1,295 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--iron-black);
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  padding: 0 16px 80px;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0 8px;
+}
+
+.closeBtn2 {
+  background: transparent;
+  color: var(--steel);
+  font-size: 18px;
+}
+
+.progress {
+  color: var(--steel);
+  font-size: 13px;
+}
+
+.painBtn {
+  background: rgba(245,165,36,0.1);
+  color: var(--steel);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.15s;
+}
+.painActive {
+  background: rgba(245,165,36,0.3);
+  color: var(--warn-amber);
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  padding: 4px 0 12px;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  min-height: 8px;
+  min-width: 8px;
+  padding: 0;
+}
+.dotActive { background: var(--signal-volt); }
+
+.exName {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.exNameBtn {
+  background: transparent;
+  color: var(--chalk);
+  font-size: 22px;
+  font-weight: 700;
+  text-align: left;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.infoIcon {
+  color: var(--steel);
+  font-size: 16px;
+}
+
+.subBadge {
+  font-size: 11px;
+  color: var(--warn-amber);
+  background: rgba(245,165,36,0.1);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.zone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.zoneInfo {
+  font-size: 12px;
+  color: var(--steel);
+}
+
+.setsContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.setRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--plate-gray);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.setNum {
+  color: var(--steel);
+  font-size: 13px;
+  width: 24px;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.stepper button {
+  width: 36px;
+  height: 36px;
+  min-height: 36px;
+  min-width: 36px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  color: var(--chalk);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.val {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--chalk);
+  min-width: 60px;
+  text-align: center;
+}
+
+.val small {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--steel);
+}
+
+.doneBtn {
+  background: var(--signal-volt);
+  color: #111;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 14px;
+  min-height: 44px;
+}
+
+.doneBtnDone {
+  background: rgba(200,245,66,0.15);
+  color: var(--signal-volt);
+}
+
+.rpeRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.rpeLabel {
+  font-size: 11px;
+  color: var(--steel);
+  margin-right: 4px;
+  white-space: nowrap;
+}
+
+.rpeChip {
+  width: 32px;
+  height: 32px;
+  min-height: 32px;
+  min-width: 32px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.06);
+  color: var(--steel);
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.rpeSelected {
+  background: var(--signal-volt);
+  color: #111;
+  font-weight: 700;
+}
+
+.nextBtn {
+  width: 100%;
+  background: var(--signal-volt);
+  color: #111;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 700;
+  height: 52px;
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+/* Summary */
+.summary {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.summaryVolt {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--signal-volt);
+}
+
+.summaryVol {
+  font-size: 72px;
+  font-weight: 700;
+  color: var(--chalk);
+}
+.summaryVol span {
+  font-size: 24px;
+  color: var(--steel);
+}
+
+.summaryLabel {
+  color: var(--steel);
+  font-size: 14px;
+}
+
+.summaryDiff {
+  color: var(--signal-volt);
+  font-size: 16px;
+}
+
+.recInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 0 6px;
+}
+
+.recReason {
+  font-size: 12px;
+  color: var(--steel);
+}
+
+.badgeUpgrade {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--signal-volt);
+}
+
+.badgeDeload {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--warn-amber);
+}
+
+.badgeBlank {
+  font-size: 11px;
+  color: var(--steel);
+}
+
+.closeBtn {
+  margin-top: 24px;
+  background: var(--plate-gray);
+  color: var(--chalk);
+  border-radius: 12px;
+  padding: 14px 40px;
+  font-size: 16px;
+  min-height: 52px;
+}
